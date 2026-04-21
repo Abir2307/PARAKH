@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_filter_date"
+        android:title="From - To Date"
+        android:icon="@android:drawable/ic_menu_today"
+        app:showAsAction="ifRoom|withText" />
+
+    <item
+        android:id="@+id/action_filter_month"
+        android:title="Monthwise"
+        android:icon="@android:drawable/ic_menu_month"
+        app:showAsAction="ifRoom|withText" />
+
+    <item
+        android:id="@+id/action_clear_filter"
+        android:title="Show All"
+        app:showAsAction="never" />
+</menu>
